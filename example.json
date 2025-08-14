@@ -1,0 +1,9 @@
+{
+    "device": 0,
+    "sensor": 0,
+    "options": {
+        "emitter_enabled": 1,
+        "exposure": 1000,
+        "gain": 16
+    }
+}
