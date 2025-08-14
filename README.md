@@ -1,4 +1,4 @@
-# rs-ctrl
+# rs-cfg
 
 A tool for setting sensor options of [RealSense cameras](https://realsenseai.com/).
 
@@ -22,10 +22,10 @@ The configuration needs to be specified as a JSON file:
 
 The properties `device` and `sensor` are the numeric device and sensor id. Possible keys for `options` are defined [here](https://intelrealsense.github.io/librealsense/python_docs/_generated/pyrealsense2.option.html#pyrealsense2.option). The values are sensor specific and some keys might not be supported at all by a particular sensor.
 
-Now, pass the JSON configuration file into `rs-ctrl`:
+Now, pass the JSON configuration file into `rs-cfg`:
 
 ```
-pipenv run python rs-ctrl.py -v example.json
+pipenv run python rs-cfg.py -v example.json
 ```
 
 (The `-v` option provides more verbose output.)

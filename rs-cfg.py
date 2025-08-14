@@ -18,7 +18,7 @@ print_verbose = lambda *args: None
 def main():
     global print_verbose
 
-    parser = argparse.ArgumentParser("rs-ctrl")
+    parser = argparse.ArgumentParser("rs-cfg")
     parser.add_argument(
         "FILE",
         help="the JSON configuration file containing the ReaslSense sensor options; skip or use - for STDIN",
